@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: art
+  description: Component for art
+  annotations:
+    circleci.com/project-slug: github/newsuk/art
+    backstage.io/source-location: url:https://github.com/newsuk/art/
+    github.com/team-slug: newsuk/art
+    backstage.io/productivity-hub-metrics-enabled: 'true'
+  tags:
+    - bu:newsuk
+spec:
+  type: service
+  lifecycle: production
+  owner: nuk
